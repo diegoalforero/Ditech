@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply antialiased text-slate-100 bg-gradient-to-br from-[#1e3a8a] via-[#1e40af] to-[#0f172a] min-h-screen selection:bg-pink-500 selection:text-white;
+  }
+}
